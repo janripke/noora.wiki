@@ -18,7 +18,7 @@ NoOra is a [plugin](http://en.wikipedia.org/wiki/Plug-in_%28computing%29) based 
 The configuration of your database project is fixed in one configuration file, called **project.conf**. This file can be found in the root folder of your database project.
 
 
-* [White paper](White paper)
+* [White paper](Whitepaper)
 * [Download](Download)
 * [Quick Start, using the command line tool](Quick Start, using the command line tool)
 * Quick Start, using the gui?
