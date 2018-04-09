@@ -18,4 +18,3 @@ This page lists the core plugins and others.
 | [Create](Plugins - Mysql - Create) | Mysql | install the create part of a database project in the database.
 | [Update](Plugins - Mysql - Update) | Mysql | install an update part of a database 
 | [Recreate](Plugins - Mysql - Recreate) | Mysql | reinstall a database project in the database.
-| [Release](Plugins - Mysql - Release) | Mysql | create a database project archive.
