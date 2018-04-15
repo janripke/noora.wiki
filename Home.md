@@ -28,7 +28,6 @@ The configuration of your database project is fixed in one configuration file, c
 * [Features](Features)
 * [Getting Help](Getting-Help)
 * [Frequently asked questions](FAQ)
-* [Who is using it](Who is using it)
 
 ## Donations ##
 Please help us with the development of the NoOra database project installer.
