@@ -26,7 +26,7 @@ The configuration of your database project is fixed in one configuration file, c
 * [Plugins](Plugins)
 * [Modules](Modules)
 * [Features](Features)
-* [Getting Help](Getting Help)
+* [Getting Help](Getting-Help)
 * [Frequently asked questions](FAQ)
 * [Who is using it](Who is using it)
 
