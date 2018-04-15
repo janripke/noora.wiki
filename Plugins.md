@@ -9,9 +9,9 @@ This page lists the core plugins and others.
 | [Drop](Plugins-Oracle-Drop) | Oracle | remove a database project from the oracle database. 
 | [Create](Plugins-Oracle-Create) | Oracle | install the create part of a database project in the oracle database.
 | [Update](Plugins-Oracle-Update) | Oracle | install an update part of a database project in the oracle database.
-| [Recreate](Plugins - Oracle - Recreate) | Oracle | reinstall a database project in the database.
-| [Unittest](Plugins - Oracle - Unittest) | Oracle | execute unittests in the database.
-| [Build](Plugins - Oracle - Build) | Oracle | create an installable component.  
+| [Recreate](Plugins-Oracle-Recreate) | Oracle | reinstall a database project in the database.
+| [Unittest](Plugins-Oracle-Unittest) | Oracle | execute unittests in the database.
+| [Build](Plugins-Oracle-Build) | Oracle | create an installable component.  
 | | | 
 | [Generate](Plugins - Mysql Generate) | Mysql | create a new mysql database project.
 | [Drop](Plugins - Mysql - Drop) | Mysql | remove a database project from the database. 
