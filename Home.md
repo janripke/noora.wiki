@@ -22,7 +22,7 @@ The configuration of your database project is fixed in one configuration file, c
 * [Download](Download)
 * [Quick Start, using the command line tool](Quick Start, using the command line tool)
 * Quick Start, using the gui?
-* [Reference Guide](Reference Guide)
+* [Reference Guide](Reference)
 * [Plugins](Plugins)
 * [Modules](Modules)
 * [Features](Features)
