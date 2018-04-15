@@ -23,4 +23,4 @@ Ok, so you now have NoOra installed and we're ready to go. Before we jump into o
  * [Oracle : Add a schema to the project](Reference-Oracle-Add-a-schema-to-the-project)
  * [Oracle : Using sql loader](Reference-Oracle-Using-sql-loader)
  * [Oracle : Property variables](Reference-Oracle-Property-variables)
- * [Oracle : Object types](Reference - Object types)
+ * [Oracle : Object types](Reference-Object-types)
