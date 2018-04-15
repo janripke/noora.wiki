@@ -4,7 +4,7 @@ Ok, so you now have NoOra installed and we're ready to go. Before we jump into o
 
 ## Mysql ##
  * [Mysql : Create a new database project](Reference-Mysql-Create-a-new-database-project)
-* [Mysql : Install a new database project in the database](Reference - Mysql - Install a new project in the database)
+* [Mysql : Install a new database project in the database](Reference-Mysql-Install-a-new-database-project-in-the-database)
 * [Mysql : Remove a project from the database](Reference - Mysql - Remove a database project)
  * [Mysql : Initiate an update on a database project](Reference - Mysql - Initiate an update on a database project)
 * [Mysql : Install an update of a database project in the database](Reference - Mysql - Install an update of a database project in the database)
