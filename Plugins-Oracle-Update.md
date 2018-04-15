@@ -1,5 +1,3 @@
-## Plugins - Update
-
 The Update Plugin is used when you want to install a specific update part of a database project in the database.
 
 - - -
