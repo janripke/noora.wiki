@@ -17,7 +17,7 @@ Ok, so you now have NoOra installed and we're ready to go. Before we jump into o
  * [Oracle : Showing plugin help](Reference-Oracle-Showing-plugin-help)
  * [Oracle : Recreate a project in the database](Reference-Oracle-Recreate-a-project-in-the-database)
  * [Oracle : Initiate an update on a database project](Reference-Oracle-Initiate-an-update-on-a-database-project)
- * [Oracle : Install an update of a database project in the database](Reference - Install an update of a database project in the database)
+ * [Oracle : Install an update of a database project in the database](Reference-Oracle-Install-an-update-of-a-database-project-in-the-database)
  * [Oracle : Create a unittest, using ut_run](Reference - Create a unittest, using ut_run)
  * [Oracle : Executing unittests in the database](Reference - Executing unittests in the database)
  * [Oracle : Add a schema to the project](Reference - Add a schema to the project)
