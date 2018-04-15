@@ -21,6 +21,6 @@ Ok, so you now have NoOra installed and we're ready to go. Before we jump into o
  * [Oracle : Create a unittest, using ut_run](Reference-Oracle-Create-a-unittest,-using-ut_run)
  * [Oracle : Executing unittests in the database](Reference-Oracle-Executing-unittests-in-the-database)
  * [Oracle : Add a schema to the project](Reference-Oracle-Add-a-schema-to-the-project)
- * [Oracle : Using sql loader](Reference - Using sql loader)
+ * [Oracle : Using sql loader](Reference-Oracle-Using-sql-loader)
  * [Oracle : Property variables](Reference - Property variables)
  * [Oracle : Object types](Reference - Object types)
