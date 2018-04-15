@@ -1,4 +1,3 @@
-# Reference - Mysql - Create a new database project #
 To start a new database project, the generate plugin is used.
 The following parameters are expected:
 
