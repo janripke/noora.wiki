@@ -2,7 +2,7 @@
 
 NoOra is - at its heart - a plugin execution framework; all the work is done by plugins. 
 This page lists the core plugins and others. 
-
+[Generate](Plugins Generate)
 | plugin | platform | description
 | :--- | :--- | :---
 | [Generate](Plugins Generate) | Oracle | create a new oracle database project.
