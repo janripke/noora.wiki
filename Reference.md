@@ -12,7 +12,7 @@ Ok, so you now have NoOra installed and we're ready to go. Before we jump into o
 
 ## Oracle ##
  * [Oracle : Create a new database project](Reference-Oracle-Create-a-new-database-project)
- * [Oracle : Install a new database project in the database](Reference - Install a new project in the database)
+ * [Oracle : Install a new database project in the database](Reference-Oracle-Install-a-new-database-project-in-the-database)
  * [Oracle : Remove a project from the database](Reference - Remove a database project)
  * [Oracle : Showing plugin help](Reference - Showing plugin help)
  * [Oracle : Recreate a project in the database](Reference - Recreate a project in the database)
