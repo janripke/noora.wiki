@@ -3,7 +3,7 @@ This guide is intended as a reference for those working with NoOra for the first
 Ok, so you now have NoOra installed and we're ready to go. Before we jump into our examples we'll very briefly go over what NoOra is and how it can help you with your daily work and collaborative efforts with team members. NoOra will, of course, work for small projects, but NoOra shines in helping teams operate more effectively by allowing team members to focus on what the stakeholders of a project require. You can leave the development and installation infrastructure to NoOra.
 
 ## Mysql ##
- * [Mysql : Create a new database project](Reference - Mysql - Create a new database project)
+ * [Mysql : Create a new database project](Reference-Mysql-Create-a-new-database-project)
 * [Mysql : Install a new database project in the database](Reference - Mysql - Install a new project in the database)
 * [Mysql : Remove a project from the database](Reference - Mysql - Remove a database project)
  * [Mysql : Initiate an update on a database project](Reference - Mysql - Initiate an update on a database project)
