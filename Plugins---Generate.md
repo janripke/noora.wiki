@@ -1,5 +1,3 @@
-## Plugins - Generate ##
-
 The Generate Plugin is used when you want to create a new database project or to initiate an update of an existing database project.
 
 - - -
