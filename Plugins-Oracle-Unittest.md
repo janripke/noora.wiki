@@ -56,5 +56,5 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ### Examples ###
 To provide you with better understanding on some usages of the Create Plugin, you can take a look into the following examples:
 
-* [Create a unittest, using ut_run](Reference - Create a unittest, using ut_run)
-* [Executing unittests in the database](Reference - Executing unittests in the database)
+* [Create a unittest, using ut_run](Reference-Oracle-Create-a-unittest,-using-ut_run)
+* [Executing unittests in the database](Reference-Oracle-Executing-unittests-in-the-database)
