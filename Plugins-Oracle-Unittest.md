@@ -37,7 +37,7 @@ The following variables are used:
 | SCHEMES | the schemas to unittest.
 | ORACLE_USERS | the oracle users used to connect to the database.
 
-A list of the available the variables can be found on the [Property variables](Reference - Property variables) pages.
+A list of the available the variables can be found on the [Property variables](Reference-Oracle-Property-variables) pages.
 
 --- 
 ### Module Dependencies ###
