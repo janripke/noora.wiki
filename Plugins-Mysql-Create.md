@@ -56,4 +56,4 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ### Examples ###
 To provide you with better understanding on some usages of the Create Plugin, you can take a look into the following examples:
 
-* [Install a new project in the database.](Reference - Mysql - Install a new project in the database)
+* [Install a new project in the database.](Reference-Mysql-Install-a-new-database-project-in-the-database)
