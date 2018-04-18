@@ -40,7 +40,3 @@ You can help us by earning free bitcoins for yourself and use NoOra as the refer
 http://freebitco.in/?r=64464
 * Roll and donate.
 
-
-## Authors ##
-[[project_admins]]
-[[download_button]]
