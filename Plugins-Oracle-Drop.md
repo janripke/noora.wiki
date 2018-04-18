@@ -67,4 +67,4 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ### Examples ###
 To provide you with better understanding on some usages of the Drop Plugin, you can take a look into the following examples:
 
-* [Remove a database project](Reference - Remove a database project)
+* [Remove a database project](Reference-Oracle-Remove-a-database-project)
