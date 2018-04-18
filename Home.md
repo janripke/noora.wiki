@@ -5,7 +5,7 @@ The supported database platforms are Oracle, Mysql and Mssql.
 
 The support for Postgresql is work in progress. Feedback is more then welcome.
 
-To promote portability and productivity NoOra applies a pattern to develop and install of both [Mysql](http://www.mysql.com) and [Oracle](http://www.oracle.com) database projects,
+To promote portability and productivity NoOra applies a pattern to develop and install of [Mysql](http://www.mysql.com) , [Mssql](https://nl.wikipedia.org/wiki/Microsoft_SQL_Server) and [Oracle](http://www.oracle.com) database projects,
 
 The concept is simple. A fixed folder structure is used on your file system. Put your [sql](http://en.wikipedia.org/wiki/SQL) scripts in the corresponding [object folder](Reference - Object types ) and NoOra knows how to install them. No operation system specific scripting, like [shell](http://en.wikipedia.org/wiki/Shell_script) or [batch](http://en.wikipedia.org/wiki/Batch_file) scripts, is required. 
 
