@@ -41,4 +41,4 @@ The following variables are used:
 | SCHEMES | the schemas used to create the installable component.
 | CREATE_OBJECTS | the database objects to build, reflecting the folders to scan for sql scripts.
 
-A list of the available the variables can be found on the [Property variables](Reference - Property variables) pages.
+A list of the available the variables can be found on the [Property variables](Reference-Oracle-Property-variables) pages.
