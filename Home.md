@@ -41,10 +41,6 @@ http://freebitco.in/?r=64464
 * Roll and donate.
 
 
-## Screenshots ##
-[[project_screenshots]]
-
-
 ## Authors ##
 [[project_admins]]
 [[download_button]]
