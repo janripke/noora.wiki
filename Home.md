@@ -15,7 +15,7 @@ NoOra is written in [Python](http://www.python.org) and can be used on multiple 
 
 NoOra is a [plugin](http://en.wikipedia.org/wiki/Plug-in_%28computing%29) based system. For example plugins for dropping, recreation and executing unit tests are available.
 
-The configuration of your database project is fixed in one configuration file, called **project.conf**. This file can be found in the root folder of your database project.
+The configuration of your database project is fixed in one configuration file, called **project.conf** (oracle), **myproject.json** (mysql, mssql). This file can be found in the root folder of your database project.
 
 
 * [White paper](Whitepaper)
