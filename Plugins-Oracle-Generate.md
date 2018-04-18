@@ -58,5 +58,5 @@ The following variables are used:
 ### Examples ###
 To provide you with better understanding on some usages of the Generate Plugin, you can take a look into the following examples:
 
-* [Create a new database project](Reference - Create a new database project)
-* [Initiate an update on a database project](Reference - Initiate an update on a database project)
+* [Create a new database project](Reference-Oracle-Create-a-new-database-project)
+* [Initiate an update on a database project](Reference-Oracle-Initiate-an-update-on-a-database-project)
