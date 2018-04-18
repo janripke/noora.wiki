@@ -45,7 +45,7 @@ The following variables are used:
 | CREATE_OBJECTS | the database objects to create, reflecting the folders to scan for sql scripts.
 | ORACLE_USERS | the oracle users used to connect to the database.
 
-A list of the available the variables can be found on the [Property variables](Reference - Property variables) pages.
+A list of the available the variables can be found on the [Property variables](Reference-Property-variables) pages.
 
 --- 
 ### Dependencies ###
