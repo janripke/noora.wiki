@@ -66,4 +66,4 @@ A list of the available the plugins can be found on the [Plugins](Plugins) pages
 ### Examples ###
 To provide you with better understanding on some usages of the Create Plugin, you can take a look into the following examples:
 
-* [Recreate a project in the database](Reference - Mysql - Recreate a project in the database)
+* [Recreate a project in the database](Reference-Mysql-Recreate-a-database-project-in-the-database)
