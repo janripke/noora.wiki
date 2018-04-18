@@ -61,4 +61,4 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ### Examples ###
 To provide you with better understanding on some usages of the Update Plugin, you can take a look into the following examples:
 
-* [Install an update of a database project in the database.](Reference - Mysql - Install an update of a database project in the database)
+* [Install an update of a database project in the database.](Reference-Mysql-Install-an-update-of-a-database-project-in-the-database)
