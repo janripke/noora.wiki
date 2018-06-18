@@ -13,7 +13,7 @@ On your command line, perform the following:
       version [1.0.0] : 1.0.0
 
 
-You will notice that the generate plugin created a directory with the name acme-db
+You will notice that the generate plugin created a directory with the name acme-db.
 Change into that directory.
 
     > cd acme-db
