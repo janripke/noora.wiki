@@ -37,7 +37,7 @@ The following constraints apply to the drop plugin:
 ---
 ### Property variables ###
 
-To drop a database project, the plugin uses property variables. These variables are configured in the **myproject.conf** contained in the root folder of the database project. 
+To drop a database project, the plugin uses property variables. These variables are configured in the **myproject.json** contained in the root folder of the database project. 
 
 The following variables are used:
 
@@ -65,6 +65,6 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ---
 
 ### Examples ###
-To provide you with better understanding on some usages of the Drop Plugin, you can take a look into the following examples:
+To provide you with better understanding on some usages of the Drop Plugin, you can examine the following examples:
 
 * [Remove a database project](Reference-Mysql-Remove-a-database-project)
