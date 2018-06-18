@@ -1,13 +1,13 @@
-The Update Plugin is used when you want to install a specific update part of a database project in the database.
+The Mysql Update plugin is used when you want to install a specific update part of a database project in your mysql database.
 
 - - -
 ### Usage ###
-The NoOra Update Plugin, executes the sql scripts contained under the update folder followed by the given version number of a database project and installs them in a database, using the CREATE_OBJECTS property variable in the **myproject.conf** file, to determine the installation order and object types to install.
+The Mysql Update plugin, executes the sql scripts contained under the alter folder followed by the given version number of a database project and installs them in a database, using the CREATE_OBJECTS property variable in the **myproject.json** file, to determine the installation order and object types to install.
 
 ---
-#### install an update of a database project in the database ####
+#### install an update of a database project in your mysql database ####
 
-To install an update of a database project in the database, the following parameters are expected:
+To install an update of a database project in your mysql database, the following parameters are expected:
 
     -h, the hostname of the mysql database.
     -v, the version of the project to install.
@@ -28,7 +28,7 @@ The update plugin has the following command line parameters:
 ---
 ### Property variables ###
 
-To install an update of a database project, the plugin uses property variables. These variables are configured in the *project.conf* file contained under the root folder of the database project. 
+To install an update of a database project, the plugin uses property variables. These variables are configured in the *project.json* file contained under the root folder of your database project. 
 
 The following variables are used:
 
@@ -59,6 +59,6 @@ A list of the available the modules can be found on the [Modules](Modules) pages
 ---
 
 ### Examples ###
-To provide you with better understanding on some usages of the Update Plugin, you can take a look into the following examples:
+To provide you with better understanding on some usages of the Update Plugin, you can examine the following examples:
 
 * [Install an update of a database project in the database.](Reference-Mysql-Install-an-update-of-a-database-project-in-the-database)
