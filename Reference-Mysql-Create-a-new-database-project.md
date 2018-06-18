@@ -1,31 +1,29 @@
 To start a new database project, the generate plugin is used.
-The following parameters are expected:
+The following parameter(s) are expected:
 
-    -pr, the database project folder name.
-    -h,  the hostname of the mysql database
-    -d,  the database used in the mysql database
-    -u,  the username in the mysql database to use for this project.
-    -p,  the password in the mysql database to use for this project.
-    -v,  the initial version of this database project.
-
+    -t,  the technology to use, in our case this is mysql.
 
 On your command line, perform the following:
 
-    > mynoora.py generate -pr=example -h=localhost -d=orcl -u=apps -p=apps -v=1.0.0
+    > mynoora.py generate -t=mysql
+      database : acme
+      host [localhost] : localhost
+      username : apps
+      password : apps
+      version [1.0.0] : 1.0.0
 
 
-You will notice that the generate plugin created a directory with the same name given as the -pr option. 
+You will notice that the generate plugin created a directory with the name acme-db
 Change into that directory.
 
-    > cd example
+    > cd acme-db
     
-
 The generate plugin created the following standard project structure.
 
-    example
-    |-- myproject.conf
+    acme-db
+    |-- myproject.json
     `-- create
-        |-- orcl
+        |-- acme
         |   `-- dat
         |       `-- dev
         |           `-- environment.sql
@@ -59,19 +57,19 @@ The generate plugin created the following standard project structure.
         |       `-- vw
 
 
-You will also notice that the generate plugin created the **orcl** directory with the same name given as the -d option. This folder is called the database folder.
+You will also notice that the generate plugin created the **acme** directory. This folder is called the database folder.
 
-The **create/orcl/dat** directory contains the project data scripts, the **create/orcl/ddl** directory contains the source code, and the **myproject.conf** is the project's Project configuration file.
+The **create/acme/dat** directory contains the project data scripts, the **create/acme/ddl** directory contains the source code, and the **myproject.json** is the project's Project configuration file.
 
 - - -
 
-## myproject.conf ###
-The **myproject.conf** file is the core of a project's configuration in NoOra. It is a single configuration file that contains the majority of information required to build a project in just the way you want. 
-This project's myproject.conf is:
+## myproject.json ###
+The **myproject.json** file is the core of a project's configuration in NoOra. It is a single configuration file that contains the majority of information required to build a project in just the way you want. 
+This project's myproject.json look like this:
 
 
      # The databases in the mysql server.
-     DATABASES=['orcl']
+     DATABASES=['acme']
      
      
      # The object folders scanned when removing database objects.
@@ -85,7 +83,7 @@ This project's myproject.conf is:
      CREATE_OBJECTS=     ['usr','dbl','lib','dir','scm','seq','syn','tab','cst','fct','prc','pkg','jar','vw','trg','idx','gra']
 
      # Contains the mysql hosts, with their corresponding database, username and password.
-     MYSQL_USERS=[['localhost','orcl','apps','apps']]
+     MYSQL_USERS=[['localhost','acme','apps','apps']]
 
      # The environment descriptor used, when no environment descriptor is given.
      # Normaly this is the development environment.
@@ -99,7 +97,7 @@ This project's myproject.conf is:
      # Normaly this variable contains the host of your production environment.
      BLOCKED_HOSTS=[]
 
-     VERSION_DATABASE='orcl'
+     VERSION_DATABASE='acme'
 
      # excluded extensions
      EXCLUDED_EXTENSIONS=['bak','~','pyc','log']
@@ -114,7 +112,7 @@ This project's myproject.conf is:
      ENVIRONMENTS=['dev','test','uat','prod']
 
      # The database which controls the verioning of the database project.
-     VERSION_DATABASE='orcl'
+     VERSION_DATABASE='acme'
 
      VERSION_UPDATE_STATEMENT="update application_properties set value='<version>' where name='application.version';"
      VERSION_INSERT_STATEMENT="insert into application_properties(name,value) values ('application.version','<version>');"
@@ -133,4 +131,4 @@ This project's myproject.conf is:
 - - -
 ## What did I just do? ##
 
-You executed the NoOra plugin generate. The generate plugin created the database project folder, the project tree and initiated the **myproject.conf** file.
+You executed the NoOra plugin generate. The generate plugin created the database project folder, the project tree and initiated the **myproject.json** file.
