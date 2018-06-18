@@ -1,8 +1,8 @@
-The Create Plugin is used when you want to install the create part of your database project in the database.
+The Mysql Create plugin is used when you want to install the create part of your database project in a mysql database.
 
 - - -
 ### Usage ###
-The NoOra Create Plugin, executes the sql scripts contained under the create folder of your database project and installs them in the database, using the CREATE_OBJECTS property variable in the **myproject.json** file, to determine the installation order and object types to install.
+The Mysql Create plugin, executes the sql scripts contained under the create folder of your database project and installs them in the database, using the CREATE_OBJECTS property variable in the **myproject.json** file, to determine the installation order and object types to install.
 
 ---
 #### install the create part of a database project in the database. ####
