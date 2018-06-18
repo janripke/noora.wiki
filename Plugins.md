@@ -1,7 +1,7 @@
 ## Plugins ##
 
-NoOra is - at its heart - a plugin execution framework; all the work is done by plugins. 
-This page lists the core plugins and others. 
+NoOra is, at its heart, a plugin execution framework; all the work is done by these plugins. 
+This page lists these plugins. 
 
 | plugin | platform | description
 | :--- | :--- | :---
