@@ -1,8 +1,8 @@
-The Drop Plugin is used when you want to remove the database project from the database.
+The Mysql Drop plugin is used when you want to remove the database project from your mysql database.
 
 - - -
 ### Usage ###
-The NoOra Drop Plugin, executes the drop scripts of the configured objects, using the DROP_OBJECTS property variable of the **myproject.conf**, in this database project 
+The Mysql Drop plugin, executes the drop scripts of the configured objects, using the DROP_OBJECTS property variable in the file **myproject.json**, contained in the root of your database project 
 
 ---
 #### remove a database project from the database. ####
@@ -37,7 +37,7 @@ The following constraints apply to the drop plugin:
 ---
 ### Property variables ###
 
-To drop a database project, the plugin uses property variables. These variables are configured in the **myproject.json** contained in the root folder of the database project. 
+To drop a database project, the plugin uses property variables. These variables are configured in the file **myproject.json** contained in the root folder of the database project. 
 
 The following variables are used:
 
