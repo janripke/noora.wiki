@@ -7,25 +7,23 @@ The NoOra Generate Plugin, attempts to create the files and directories of a dat
 ---
 #### create a new database project ####
 
-To create a new database project, the following parameters are expected:
+To create a new database project, the following parameter is expected:
 
-    -pr, the database project folder name.
-    -h,  the hostname of the mysql database
-    -d,  the database used in the mysql database
-    -u,  the username in the mysql database to use for this project.
-    -p,  the password in the mysql database to use for this project.
-    -v,  the initial version of this database project.
-
+    -t,  the technology to use, in our case this is mysql.
  
 To create the **example** database project perform the following on your command line:
 
-    > mynoora.py generate -pr=example -h=localhost -d=orcl -u=apps -p=apps -v=1.0.0
-
+    > mynoora.py generate -t=mysql
+      database : acme
+      host [localhost] : localhost
+      username : apps
+      password : apps
+      version [1.0.0] : 1.0.0
 ---
 
 #### Initiate an update of an existing database project ####
 
-To initiate an update of an existing database, the following parameter(s) are availabe:
+To initiate an update of an existing database, the following parameter(s) are available:
 
     * [-v], the version number used for the update
 
@@ -40,7 +38,7 @@ To initiate a specific version, perform the following on your command line:
 ---
 ### Property variables ###
 
-To generate database project, the plugin uses property variables. These variables are configured in the *project.conf* contained in the root folder of the database project. 
+To generate database project, the plugin uses property variables. These variables are configured in the file *myproject.json*, contained in the root folder of the database project. 
 
 The following variables are used:
 
@@ -56,7 +54,7 @@ The following variables are used:
 
 ---
 ### Examples ###
-To provide you with better understanding on some usages of the Generate Plugin, you can take a look into the following examples:
+To provide you with better understanding on some usages of the Generate Plugin, you can examine the following examples:
 
 * [Create a new database project](Reference-Mysql-Create-a-new-database-project)
 * [Initiate an update on a database project](Reference-Mysql-Initiate-an-update-on-a-database-project)
