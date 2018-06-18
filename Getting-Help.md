@@ -8,7 +8,7 @@ Here's a list of actions that you can take:
 Please search one of them before going any further.
  * Submit an issue.
 
-### How to submit a issue ###
+### How to submit an issue ###
 
 Just describing the problem is not enough. It takes a developer a lot of time to make a usable **project.conf** to even attempt to assess the problem. Issues that states problems without something usable to try out will be closed as incomplete.
 
