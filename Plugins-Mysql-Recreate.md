@@ -1,11 +1,12 @@
 
     > this page applies to release 1.0.2 and later.
 
-The Recreate Plugin is used when you want to re-install a database project in the database up to the last version or a specific version. By default the last version is assumed.
+The Recreate Plugin is used when you want to re-install the database project in your mysql database, up to the last version or a specific version. By default the last version is assumed.
+This plugin is very useful when you want to test validity of your sql scripts in your development database or in a scenario that you use a build server for your database projects.
 
 - - -
 ### Usage ###
-The NoOra Recreate Plugin, first drops the project in the database by executing the Drop Plugin. When finished the project is created in the database by using the Create Plugin and if needed the Update Plugin, depending on the version that is required.
+The Mysql Recreate plugin, first drops the project in the database by executing the Drop Plugin. When finished the project is created in the database by using the Create Plugin and if needed the Update Plugin, depending on the version that is required.
 
 ---
 #### recreate a project in the database. ###
@@ -31,7 +32,7 @@ The recreate plugin has the following command line parameters:
 ---
 ### Property variables ###
 
-To recreate a database project, the plugin uses property variables. These variables are configured in the **myproject.conf** file contained under the root folder of the database project. 
+To recreate a database project, the plugin uses property variables. These variables are configured in the **myproject.json** file contained under the root folder of your database project. 
 
 The following variables are used:
 
@@ -64,6 +65,6 @@ A list of the available the plugins can be found on the [Plugins](Plugins) pages
 ---
 
 ### Examples ###
-To provide you with better understanding on some usages of the Create Plugin, you can take a look into the following examples:
+To provide you with better understanding on some usages of the Create Plugin, you can examine the following examples:
 
 * [Recreate a project in the database](Reference-Mysql-Recreate-a-project-in-the-database)
