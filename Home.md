@@ -1,7 +1,7 @@
 ![noora logo](https://a.fsdn.com/allura/p/noora/icon)
 NoOra is a database deployment tool which can be used to automate the database deployment cycle and is designed for agile and or devops teams.
 
-The supported database platforms are Oracle, Mysql and Mssql.
+The supported database technologies are Oracle, Mysql and Mssql.
 
 The support for Postgresql is work in progress. Feedback is more then welcome.
 
