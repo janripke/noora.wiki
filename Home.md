@@ -9,7 +9,7 @@ To promote portability and productivity NoOra applies a pattern to develop and i
 
 The concept is simple. A fixed folder structure is used on your file system. Put your [sql](http://en.wikipedia.org/wiki/SQL) scripts in the corresponding [object folder](Reference-Object-types) and NoOra knows how to install them. No operation system specific scripting, like [shell](http://en.wikipedia.org/wiki/Shell_script) or [batch](http://en.wikipedia.org/wiki/Batch_file) scripts, is required. 
 
-You can install Packages,Tables,.. and data. An installation can be made environment specific, if you have more then one database. Multiple schema's are also supported.
+You can install packages,tables,.. and data. An installation can also be made environment specific, if you have more then one database. Multiple schema's or databases are also supported, depending on the database technology you use.
 
 NoOra is written in [Python](http://www.python.org) and can be used on multiple operating systems like [Unix](http://en.wikipedia.org/wiki/Unix), [Linux](http://en.wikipedia.org/wiki/Linux), [Mac](http://en.wikipedia.org/wiki/Mac_OS) and [Windows](http://en.wikipedia.org/wiki/Microsoft_Windows).
 
