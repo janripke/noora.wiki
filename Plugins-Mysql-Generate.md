@@ -11,7 +11,7 @@ To create a new database project, the following parameter is expected:
 
     -t,  the technology to use, in our case this is mysql.
  
-To create the **example** database project perform the following on your command line:
+To create the example database project (acme-db), perform the following on your command line:
 
     > mynoora.py generate -t=mysql
       database : acme
