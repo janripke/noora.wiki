@@ -3,10 +3,10 @@ The following parameters are expected:
 
     -h, the hostname of the mysql database.
 
-I assume that that database project **example* is used.
+I assume that that database project *acme-db* is used.
 Change into that directory.
 
-    > cd example
+    > cd acme-db
 
 
 On your command line, perform the following:
@@ -16,11 +16,11 @@ On your command line, perform the following:
 
 The command line will print out various actions, the following is shown.
 
-    dropping database 'orcl' on host 'localhost' using environment 'dev'
+    dropping database 'acme' on host 'localhost' using environment 'dev'
     /noora/src/org/noora/plugin/mysql/drop/vw/drop_views.sql
     /noora/src/org/noora/plugin/mysql/drop/tab/drop_tables.sql
     /noora/src/org/noora/plugin/mysql/drop/fct/drop_functions.sql
-    database 'orcl' dropped.
+    database 'acme' dropped.
 
 - - -
 ## What did I just do? ##
