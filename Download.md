@@ -1,5 +1,6 @@
-# Clone or download
 `https://github.com/janripke/noora.git`
+
+***
 
 # Installation
 Noora currently supports Python 2.x
