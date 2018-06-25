@@ -11,11 +11,11 @@ Enter the following to install noora on your system. In this example noora versi
 ## Install from source using virtualenv
 First, clone the repo on your machine and then install with pip:
 
-`$ git clone https://github.com/janripke/noora`
-`$ cd noora`
-`$ virtualenv env`
-`$ source env/bin/activate`
-`$ pip install .`
+* `$ git clone https://github.com/janripke/noora`
+* `$ cd noora`
+* `$ virtualenv env`
+* `$ source env/bin/activate`
+* `$ pip install .`
 
 
 ## Check that the installation worked
