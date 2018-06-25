@@ -22,7 +22,8 @@ First, clone the repo on your machine and then install with pip:
 
 Simply run :
 * `$ mynoora help`
-* NoOra a database deployment tool.
-* https://github.com/janripke/noora
-* 1.0.9
+
+NoOra a database deployment tool.
+https://github.com/janripke/noora
+1.0.9
 
